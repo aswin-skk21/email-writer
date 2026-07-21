@@ -1,0 +1,17 @@
+.DS_Store
+.idea/
+.claude/
+
+# React
+email-writer-react/node_modules/
+email-writer-react/dist/
+email-writer-react/dist-ssr/
+email-writer-react/*.local
+
+# Spring Boot
+email-writer-sb/target/
+email-writer-sb/untitled folder/
+
+# Env files
+.env
+*.env.local

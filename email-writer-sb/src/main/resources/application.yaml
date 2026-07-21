@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: email-writer
+    gemini:
+      api:
+        url: ${GEMINI_API_URL}
+        key: ${GEMINI_API_KEY}
